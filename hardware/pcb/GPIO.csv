@@ -1,0 +1,37 @@
+﻿GPIO,Signal,Direction,Notes
+0,BOOT,Input,Strapping; button and pullup only
+1,RUN_REQUEST,Output,Default LOW via R3; fresh START required after boot/reset/fault/STOP. Firmware implementation required.
+2,UNUSED_GPIO2,Unused,v0.4: ARM/current telemetry/external watchdog removed; pin left unconnected.
+3,RESERVED_STRAP,Unused,No peripheral loading
+4,VBAT_SENSE,Analog input,Battery divider loaded gain 0.2; calibrate ADC; sample only while RESET_OK high.
+5,UNUSED_GPIO5,Unused,v0.4: ARM/current telemetry/external watchdog removed; pin left unconnected.
+6,UNUSED_GPIO6,Unused,v0.4: ARM/current telemetry/external watchdog removed; pin left unconnected.
+7,MOTOR_R_DIR,Output,Replaces SC16IS752 GPIO3; pulldown
+8,I2C_SDA,Bidirectional,Existing assignment
+9,I2C_SCL,Output,Existing assignment
+10,UWB_A_TX,Output,UART1; MCU TX to UWB RX
+11,UWB_A_RX,Input,UART1; MCU RX from UWB TX
+12,UWB_B_TX,Output,UART2; MCU TX to UWB RX
+13,UWB_B_RX,Input,UART2; MCU RX from UWB TX
+14,UWB_RST_A_CTL,Output,Through Q1 open drain; default released
+15,UWB_RST_B_CTL,Output,Through Q2 open drain; default released
+16,TOF_A_SHUT_CTL,Output,Through Q3; default sensor shutdown
+17,TOF_B_SHUT_CTL,Output,Through Q4; default sensor shutdown
+18,MOTOR_L_PWM,Output,Existing assignment; add explicit pulldown
+19,USB_DM_MCU,USB,Reserved for native USB
+20,USB_DP_MCU,USB,Reserved for native USB
+21,MOTOR_L_DIR,Output,Existing assignment; explicit pulldown
+35,VBUS_PRESENT_N,Input,N16 only plan; USB VBUS sensed through NMOS; no 5V on GPIO
+36,RESERVED_GPIO36,Unused,Unconnected. Camera power uses manual JP1/JP2 shunts.
+37,UNUSED_GPIO37,Unused,v0.4: ARM/current telemetry/external watchdog removed; pin left unconnected.
+38,FAULT_L_N,Input,N16 module has no DevKit LED; 3.3V pullup
+39,ENC_L_A,Input,Existing assignment; from 3.3V buffer
+40,ENC_L_B,Input,Existing assignment; from 3.3V buffer
+41,ENC_R_A,Input,Existing assignment; from 3.3V buffer
+42,ENC_R_B,Input,Existing assignment; from 3.3V buffer
+43,UART0_TX_DEBUG_OR_CAM,Output,Shared optional camera control and boot header; mutually exclusive; boot messages present
+44,UART0_RX_DEBUG_OR_CAM,Input,Shared optional camera control and boot header; never connect two external TX drivers
+45,RESERVED_STRAP,Unused,Do not alter flash voltage selection
+46,RESERVED_STRAP,Unused,Input-only strapping pin; no peripheral loading
+47,MOTOR_R_PWM,Output,Existing assignment; explicit pulldown
+48,FAULT_R_N,Input,N16 module has no DevKit LED; 3.3V pullup

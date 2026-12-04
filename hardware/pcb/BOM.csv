@@ -1,0 +1,111 @@
+Reference,Value,Footprint,Sheet,Assembly,Quantity,MPN
+J1,F970 / EXTERNAL FUSE FIRST,"Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",V04_01_Power,FIT,1,1715721
+D1,SBM1040-13-F,Robot_V1:D_SBM1040_POWERMITE3,V04_01_Power,FIT,1,SBM1040-13-F
+J2,EXTERNAL MASTER SWITCH,"Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",V04_01_Power,FIT,1,1715721
+C1,470u / 16V,Robot_V1:CP_Radial_D8max_P2to3p5_Slotted,V04_01_Power,FIT,1,User-held 470uF 16V; exact series unknown / qualified equivalent
+C2,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_01_Power,FIT,1,12065C104JAT2A
+J3,EXT 6V CONVERTER,"Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal",V04_01_Power,FIT,1,1715747
+PS1,DFR0570 / BOARD-MOUNTED,Robot_V1:DFR0570_REV4_01_PhotoFit_SMD,V04_01_Power,FIT,1,DFR0570
+PS2,DFR0753 / BOARD-MOUNTED,Robot_V1:DFR0753_CK1408_V2_PhotoFit_SMD,V04_01_Power,FIT,1,DFR0753
+TP1,BAT_SW,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_01_Power,FIT,1,Bare PCB test pad
+TP2,VMOTOR_6V,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_01_Power,FIT,1,Bare PCB test pad
+TP3,+5V_SYS,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_01_Power,FIT,1,Bare PCB test pad
+TP7,+3V3,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_01_Power,FIT,1,Bare PCB test pad
+TP6,GND,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_01_Power,FIT,1,Bare PCB test pad
+U9,ESP32-S3-WROOM-1-N16,Robot_V1:RF_Module__ESP32-S3-WROOM-1,V04_02_Controller,FIT,1,ESP32-S3-WROOM-1-N16
+C29,47u / 10V X5R,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_02_Controller,FIT,1,GRM21BR61A476ME15K
+C30,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_02_Controller,FIT,1,12065C104JAT2A
+R29,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_02_Controller,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R30,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_02_Controller,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+SW1,PTS645SL43SMTR92LFS,Robot_V1:Button_Switch_SMD__SW_SPST_PTS645Sx43SMTR92,V04_02_Controller,FIT,1,PTS645SL43SMTR92LFS
+SW2,PTS645SL43SMTR92LFS,Robot_V1:Button_Switch_SMD__SW_SPST_PTS645Sx43SMTR92,V04_02_Controller,FIT,1,PTS645SL43SMTR92LFS
+U12,TLV803EA30DBZR,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_02_Controller,FIT,1,TLV803EA30DBZR
+C33,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_02_Controller,FIT,1,12065C104JAT2A
+J20,UART DEBUG / 3.3V LOGIC,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical,V04_02_Controller,FIT,1,Generic 2.54mm straight header
+J21,USB4105-GF-A-060,Robot_V1:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,V04_03_USB,FIT,1,USB4105-GF-A-060
+U13,TPD2E2U06DCKR-TP,Robot_V1:Package_TO_SOT_SMD__SOT-323_SC-70,V04_03_USB,FIT,1,TPD2E2U06DCKR-TP
+R33,22R,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_03_USB,FIT,1,RC0805FR-0722RL
+R34,22R,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_03_USB,FIT,1,RC0805FR-0722RL
+R31,5.1k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_03_USB,FIT,1,ERJ-6ENF5101V
+R32,5.1k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_03_USB,FIT,1,ERJ-6ENF5101V
+Q5,2N7002MTF,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_03_USB,FIT,1,2N7002MTF
+R35,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_03_USB,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R36,100k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_03_USB,FIT,1,RC0805FR-07100KL
+R37,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_03_USB,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+U2,DRV8874PWPR,Robot_V1:DRV8874_PWP0016J_Thermal,V04_04_Driver,FIT,1,DRV8874PWPR
+C5,22n / 25V,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_04_Driver,FIT,1,C0805C223K5RECAUTO
+C6,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_04_Driver,FIT,1,12065C104JAT2A
+C7,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_04_Driver,FIT,1,12065C104JAT2A
+C8,470u / 16V,Robot_V1:CP_Radial_D8max_P2to3p5_Slotted,V04_04_Driver,FIT,1,User-held 470uF 16V; exact series unknown / qualified equivalent
+R5,4.7k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_04_Driver,FIT,1,RC0805FR-074K7L
+C9,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_04_Driver,FIT,1,12065C104JAT2A
+R6,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_04_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+J9,FIT0450 MOTOR L,"Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",V04_04_Driver,FIT,1,1715721
+R41,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_04_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R43,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_04_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+U3,DRV8874PWPR,Robot_V1:DRV8874_PWP0016J_Thermal,V04_05_Driver,FIT,1,DRV8874PWPR
+C10,22n / 25V,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_05_Driver,FIT,1,C0805C223K5RECAUTO
+C11,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_05_Driver,FIT,1,12065C104JAT2A
+C12,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_05_Driver,FIT,1,12065C104JAT2A
+C13,470u / 16V,Robot_V1:CP_Radial_D8max_P2to3p5_Slotted,V04_05_Driver,FIT,1,User-held 470uF 16V; exact series unknown / qualified equivalent
+R7,4.7k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_05_Driver,FIT,1,RC0805FR-074K7L
+C14,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_05_Driver,FIT,1,12065C104JAT2A
+R8,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_05_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+J10,FIT0450 MOTOR R,"Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",V04_05_Driver,FIT,1,1715721
+R42,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_05_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R28,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_05_Driver,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+J14,UWB / CUSTOM UART HARNESS,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical,V04_06_Sensors,FIT,1,Generic 2.54mm straight header
+Q1,2N7002MTF,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_06_Sensors,FIT,1,2N7002MTF
+R16,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_06_Sensors,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+J15,UWB / CUSTOM UART HARNESS,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical,V04_06_Sensors,FIT,1,Generic 2.54mm straight header
+Q2,2N7002MTF,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_06_Sensors,FIT,1,2N7002MTF
+R17,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_06_Sensors,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+C21,4.7u,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_06_Sensors,FIT,1,TMK212AB7475KG-T
+J17,VL53L4CD / HARNESS BY SIGNAL,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x07_P2.54mm_Vertical,V04_06_Sensors,FIT,1,Generic 2.54mm straight header
+Q3,2N7002MTF,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_06_Sensors,FIT,1,2N7002MTF
+R18,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_06_Sensors,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+J18,VL53L4CD / HARNESS BY SIGNAL,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x07_P2.54mm_Vertical,V04_06_Sensors,FIT,1,Generic 2.54mm straight header
+Q4,2N7002MTF,Robot_V1:Package_TO_SOT_SMD__SOT-23,V04_06_Sensors,FIT,1,2N7002MTF
+R19,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_06_Sensors,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R1,2.2k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_06_Sensors,FIT,1,RC0805FR-072K2L
+R2,2.2k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_06_Sensors,FIT,1,RC0805FR-072K2L
+J8,I2C EXPANSION / IMU,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical,V04_06_Sensors,DNP,1,Generic 2.54mm straight header
+J12,ENCODER L / custom harness,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical,V04_07_Encoders,FIT,1,Generic 2.54mm straight header
+J13,ENCODER R / custom harness,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical,V04_07_Encoders,FIT,1,Generic 2.54mm straight header
+U5,SN74LVC125APWR,Robot_V1:Package_SO__TSSOP-14_4.4x5mm_P0.65mm,V04_07_Encoders,FIT,1,SN74LVC125APWR
+R11,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_07_Encoders,DNP,1,10k 5% 0.25W axial DIN0207 P10.16
+R12,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_07_Encoders,DNP,1,10k 5% 0.25W axial DIN0207 P10.16
+R13,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_07_Encoders,DNP,1,10k 5% 0.25W axial DIN0207 P10.16
+R14,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_07_Encoders,DNP,1,10k 5% 0.25W axial DIN0207 P10.16
+C16,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_07_Encoders,FIT,1,12065C104JAT2A
+R22,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+R65,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+R23,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+C22,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_08_Control,FIT,1,12065C104JAT2A
+U14,TMUX1511PWR,Robot_V1:Package_SO__TSSOP-14_4.4x5mm_P0.65mm,V04_08_Control,FIT,1,TMUX1511PWR
+C35,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_08_Control,FIT,1,12065C104JAT2A
+R47,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+R46,100k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+R64,100k,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_08_Control,FIT,1,RC0805FR-07100KL
+U18,SN74LVC1G08DBVR,Robot_V1:Package_TO_SOT_SMD__SOT-23-5,V04_08_Control,FIT,1,SN74LVC1G08DBVR
+C39,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_08_Control,FIT,1,12065C104JAT2A
+R3,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_08_Control,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+R10,10k,Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,V04_08_Control,FIT,1,10k 5% 0.25W axial DIN0207 P10.16
+TP5,MOTOR_ENABLE,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_08_Control,FIT,1,Bare PCB test pad
+TP8,RESET_OK,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_08_Control,FIT,1,Bare PCB test pad
+TP10,VBAT_SENSE,Robot_V1:TestPoint__TestPoint_Pad_D2.0mm,V04_08_Control,FIT,1,Bare PCB test pad
+J22,ESP32-CAM A / CUSTOM 5-WIRE,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical,V04_09_Cameras,FIT,1,Generic 2.54mm straight header
+JP1,CAM A POWER,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical,V04_09_Cameras,FIT,1,Generic 2.54mm straight header
+C34,10u / 25V,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_09_Cameras,FIT,1,GMC21X7R106K25NT
+U15,TMUX1511PWR,Robot_V1:Package_SO__TSSOP-14_4.4x5mm_P0.65mm,V04_09_Cameras,FIT,1,TMUX1511PWR
+C36,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_09_Cameras,FIT,1,12065C104JAT2A
+R66,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_09_Cameras,FIT,1,RC0805FR-07100KL
+J23,ESP32-CAM B / DNP,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical,V04_09_Cameras,DNP,1,Generic 2.54mm straight header
+JP2,CAM B POWER / DNP,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical,V04_09_Cameras,DNP,1,Generic 2.54mm straight header
+C40,10u / 25V,Robot_V1:Capacitor_SMD__C_0805_2012Metric,V04_09_Cameras,DNP,1,GMC21X7R106K25NT
+U16,TMUX1511PWR,Robot_V1:Package_SO__TSSOP-14_4.4x5mm_P0.65mm,V04_09_Cameras,DNP,1,TMUX1511PWR
+C37,100n / 50V,Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,V04_09_Cameras,DNP,1,12065C104JAT2A
+R67,100k 1%,Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,V04_09_Cameras,DNP,1,RC0805FR-07100KL
+JP3,UART A/B / REMOVE FOR DEBUG,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_2x03_P2.54mm_Vertical,V04_09_Cameras,FIT,1,Generic 2.54mm straight header
+JP4,UWB 3V3 SHUNT / FIT CAP,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical,V04_10_UWB_Power,FIT,1,2.54mm pin header 1x02
+J24,UWB REGULATOR / NO SHUNT,Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical,V04_10_UWB_Power,FIT,1,2.54mm pin header 1x03

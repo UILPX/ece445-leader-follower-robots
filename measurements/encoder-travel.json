@@ -1,0 +1,44 @@
+{
+  "board": "B",
+  "command": "Reverse 500 mm, onboard encoder position loop",
+  "stop_reason": "Onboard encoder target reached",
+  "wheel_order": [
+    "left",
+    "right"
+  ],
+  "target_counts_in_forward_coordinates": [
+    -9278,
+    -9278
+  ],
+  "raw_start": [
+    0,
+    -7
+  ],
+  "raw_settled": [
+    -9322,
+    9320
+  ],
+  "raw_delta": [
+    -9322,
+    9327
+  ],
+  "millimetres_per_count": 0.05388813148610742,
+  "reverse_travel_mm": [
+    502.345,
+    502.615
+  ],
+  "mean_encoder_travel_mm": 502.48,
+  "wheel_difference_mm": 0.269,
+  "first_reported_done_raw": [
+    -9240,
+    9248
+  ],
+  "settled_verified": true,
+  "laser_reference": "Same single vehicle reference point to wall, operator measurement; yaw and lateral drift were not measured.",
+  "laser_start_mm": 317,
+  "laser_end_mm": 817,
+  "laser_travel_mm": 500,
+  "measured_minus_requested_mm": 0,
+  "mean_encoder_minus_laser_mm": 2.48,
+  "mean_encoder_minus_laser_percent": 0.496
+}

@@ -1,0 +1,206 @@
+{
+  "scope": "Static points on one straight lane, same two chassis and orientation. The output estimates bumper gap, not true antenna distance or full relative pose.",
+  "reference": "B paired front ToF median at start, minus 18.35 mm recess and 8.15 mm rear surface inset; subsequent displacements from settled differential wheel counts. Rear tag poses used as independent checks; approximate camera intrinsics.",
+  "input": "Per-link median antenna ranges in mm at rest; predicted gap = median of the four (slope * range_mm + intercept_mm) values.",
+  "training_points": [
+    "start",
+    "back15",
+    "back30",
+    "back45",
+    "back60"
+  ],
+  "holdout": "Forward return to an unseen intermediate distance after the longest retreat.",
+  "fit": {
+    "0-7": {
+      "slope": 0.8530649245353626,
+      "intercept_mm": -304.84861419483565
+    },
+    "0-6": {
+      "slope": 0.8540365130692534,
+      "intercept_mm": -391.0994907033139
+    },
+    "1-7": {
+      "slope": 0.8397552516374247,
+      "intercept_mm": -464.55265076186885
+    },
+    "1-6": {
+      "slope": 0.8562496201570023,
+      "intercept_mm": -251.11319384654342
+    }
+  },
+  "points": [
+    {
+      "name": "start",
+      "retreat_wheels_mm": [
+        -0.0,
+        0.0
+      ],
+      "reference_gap_mm": 133.5,
+      "tof_pair_count": 22,
+      "tof_mean_beam_median_mm": 160.0,
+      "rear_tag_count": 0,
+      "visual_gap_mm": null,
+      "visual_yaw_deg": null,
+      "uwb_medians_mm": {
+        "0-7": 520.0,
+        "0-6": 620.0,
+        "1-7": 655.0,
+        "1-6": 420.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 123.46,
+      "error_mm": -10.04
+    },
+    {
+      "name": "back15",
+      "retreat_wheels_mm": [
+        151.75,
+        154.61
+      ],
+      "reference_gap_mm": 286.68,
+      "tof_pair_count": 0,
+      "tof_mean_beam_median_mm": null,
+      "rear_tag_count": 22,
+      "visual_gap_mm": 255.0,
+      "visual_yaw_deg": -2.7,
+      "uwb_medians_mm": {
+        "0-7": 680.0,
+        "0-6": 750.0,
+        "1-7": 960.0,
+        "1-6": 660.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 294.62,
+      "error_mm": 7.94
+    },
+    {
+      "name": "back30",
+      "retreat_wheels_mm": [
+        302.85,
+        306.14
+      ],
+      "reference_gap_mm": 437.99,
+      "tof_pair_count": 0,
+      "tof_mean_beam_median_mm": null,
+      "rear_tag_count": 22,
+      "visual_gap_mm": 406.4,
+      "visual_yaw_deg": -3.1,
+      "uwb_medians_mm": {
+        "0-7": 880.0,
+        "0-6": 1070.0,
+        "1-7": 1190.0,
+        "1-6": 820.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 486.87,
+      "error_mm": 48.88
+    },
+    {
+      "name": "back45",
+      "retreat_wheels_mm": [
+        456.32,
+        460.42
+      ],
+      "reference_gap_mm": 591.87,
+      "tof_pair_count": 0,
+      "tof_mean_beam_median_mm": null,
+      "rear_tag_count": 22,
+      "visual_gap_mm": 559.8,
+      "visual_yaw_deg": -1.65,
+      "uwb_medians_mm": {
+        "0-7": 1050.0,
+        "0-6": 1190.0,
+        "1-7": 1260.0,
+        "1-6": 990.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 595.06,
+      "error_mm": 3.19
+    },
+    {
+      "name": "back60",
+      "retreat_wheels_mm": [
+        609.26,
+        613.89
+      ],
+      "reference_gap_mm": 745.08,
+      "tof_pair_count": 0,
+      "tof_mean_beam_median_mm": null,
+      "rear_tag_count": 22,
+      "visual_gap_mm": 709.9,
+      "visual_yaw_deg": 2.5,
+      "uwb_medians_mm": {
+        "0-7": 1230.0,
+        "0-6": 1230.0,
+        "1-7": 1315.0,
+        "1-6": 1140.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 692.19,
+      "error_mm": -52.89
+    },
+    {
+      "name": "holdout",
+      "retreat_wheels_mm": [
+        379.91,
+        384.98
+      ],
+      "reference_gap_mm": 515.94,
+      "tof_pair_count": 0,
+      "tof_mean_beam_median_mm": null,
+      "rear_tag_count": 22,
+      "visual_gap_mm": 485.1,
+      "visual_yaw_deg": -1.95,
+      "uwb_medians_mm": {
+        "0-7": 1000.0,
+        "0-6": 1150.0,
+        "1-7": 1170.0,
+        "1-6": 910.0
+      },
+      "unique_frames": {
+        "0-7": 22,
+        "0-6": 22,
+        "1-7": 22,
+        "1-6": 22
+      },
+      "estimated_gap_mm": 538.15,
+      "error_mm": 22.21
+    }
+  ],
+  "holdout_per_link_gap_mm": {
+    "0-7": 548.22,
+    "0-6": 591.04,
+    "1-7": 517.96,
+    "1-6": 528.07
+  },
+  "nominal_calibrated_gap_mm": [
+    133.5,
+    745.08
+  ],
+  "raw_directory": "runs\\uwb-motion"
+}

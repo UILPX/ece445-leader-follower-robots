@@ -1,0 +1,2 @@
+(version 1)
+(rule "USB local clearance" (condition "A.NetName == 'USB_CC1' || A.NetName == 'USB_CC2' || A.NetName == 'USB_VBUS' || A.NetName == 'USB_DM_PORT' || A.NetName == 'USB_DP_PORT' || B.NetName == 'USB_CC1' || B.NetName == 'USB_CC2' || B.NetName == 'USB_VBUS' || B.NetName == 'USB_DM_PORT' || B.NetName == 'USB_DP_PORT'") (constraint clearance (min 0.16mm)))

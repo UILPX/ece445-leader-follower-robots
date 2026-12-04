@@ -1,0 +1,6 @@
+wifi_credentials.h
+__pycache__/
+*.pyc
+*.kicad_prl
+*.kicad_pcb-bak
+*-backups/
